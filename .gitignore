@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Packaging
+build/
+dist/
+*.spec
+
+# Local secrets and config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/settings.json
+
+# Editor/system
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local packaging
+*.zip
